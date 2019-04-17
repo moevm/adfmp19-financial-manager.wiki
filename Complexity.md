@@ -9,5 +9,5 @@
 
 ### Главный экран 
 
-
+![](https://github.com/moevm/adfmp19-financial-manager/blob/master/1.jpg)
 
